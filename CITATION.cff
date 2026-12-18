@@ -1,0 +1,41 @@
+cff-version: 1.2.0
+message: "If you use VoteLayout, please cite it using the metadata below."
+type: software
+title: "VoteLayout: An Interactive Web Designer for 2D Physical Polling Place Layouts and Accessible Walking Paths"
+abstract: >-
+  VoteLayout is an interactive web application for designing 2D layouts of physical polling places and planning accessible walking paths for voters.
+authors:
+  - given-names: Borano
+    family-names: Llana
+    affiliation: University of Rhode Island
+  - given-names: Marcin Arkadiusz
+    family-names: Pawlukiewicz
+    affiliation: Naval Undersea Warfare Center Division Newport
+  - given-names: Yusra
+    family-names: Suhail
+    affiliation: University of Rhode Island
+  - given-names: Emory
+    family-names: Salaun
+    affiliation: University of Rhode Island
+  - given-names: Brandt
+    family-names: Ogden
+    affiliation: MIT Lincoln Laboratory
+  - given-names: Nicholas D.
+    family-names: Bernardo
+    name-suffix: Jr.
+    affiliation: University of Rhode Island
+  - given-names: Gretchen A.
+    family-names: Macht
+    affiliation: University of Rhode Island
+  - given-names: Shaun
+    family-names: Wallace
+    affiliation: University of Rhode Island
+repository-code: "https://github.com/uri-hax/votelayout"
+url: "https://votelayout.app"
+license: Apache-2.0
+keywords:
+  - polling place
+  - election administration
+  - accessibility
+  - layout design
+  - web application
