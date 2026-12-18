@@ -1,0 +1,30 @@
+# Go
+/bin/
+/vendor/
+
+# Build files
+*.exe
+*.test
+*.out
+
+# SQLite database
+*.sqlite
+*.db
+
+# Local secrets
+.env
+.env.*
+!.env.example
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
+# SQLite side files and DB snapshots
+*.sqlite-*
+*.sqlite3
+*.dump
+*.sql.gz

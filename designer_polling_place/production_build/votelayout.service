@@ -1,0 +1,26 @@
+# Example systemd unit for the SvelteKit frontend (adapter-node build).
+# Replace every YOUR_/path/to placeholder before installing.
+# The Go API (designer_polling_place_backend) needs its own unit or process
+# manager; it is not started by this file.
+[Unit]
+Description=Vote Layout App
+After=network.target
+
+[Service]
+Type=simple
+# Run as an unprivileged service account, not root.
+User=YOUR_APP_USER
+Group=YOUR_APP_GROUP
+WorkingDirectory=/path/to/repo/designer_polling_place/svelte-app
+# Absolute path to the node binary (e.g. output of `which node`).
+ExecStart=/path/to/node build
+# Optional: ORIGIN=https://YOUR_DOMAIN pins the public URL adapter-node uses
+# for origin/CSRF checks behind a reverse proxy.
+Environment=NODE_ENV=production PORT=3000
+Restart=always
+RestartSec=5
+StandardOutput=journal
+StandardError=journal
+
+[Install]
+WantedBy=multi-user.target
