@@ -1,5 +1,7 @@
 # VoteLayout: A Polling-Place Layout Designer
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25364253.svg)](https://doi.org/10.5281/zenodo.25364253)
+
 VoteLayout is a web-based tool for designing physical polling spaces. A live deployment is available at **https://votelayout.app**.
 
 Election officials and poll workers can lay out a voting location on a tile grid: walls, entrances and exits, floor, voting equipment (booths, ballot scanners, tables, outlets) and staff/voter markers (check-in, supervisor, clerk, moderator, accessible voting booth). Voter-flow paths can be drawn on top of the layout, and designs can be annotated, saved, shared with other users or groups, and exported for printing. The repository contains the SvelteKit frontend, a Go REST API backed by SQLite, and deployment helpers.
@@ -70,6 +72,27 @@ npm run dev              # Vite dev server
 The frontend's server code expects the backend at `http://localhost:8080/api/v0/` (hard-coded in `src/lib/server/auth.ts`). Login and signup form posts are accepted only from the origins listed in `src/lib/server/secure.ts` (the Vite dev server `http://localhost:5173` and the live site); add your own origin there when using `npm run preview` or deploying elsewhere. Other scripts: `npm run build`, `npm run preview`, `npm run check`, `npm run lint`, `npm run format`.
 
 For production, `npm run build` produces a Node server (adapter-node) that is started with `node build`; the port is taken from the `PORT` environment variable. `designer_polling_place/production_build/` contains an example systemd unit for this.
+
+## Citation
+
+If you use VoteLayout in your research, please cite it. GitHub's "Cite this repository" button (from `CITATION.cff`) gives APA and BibTeX formats, or use:
+
+```bibtex
+@software{llana_votelayout_2026,
+  author    = {Llana, Borano and Pawlukiewicz, Marcin Arkadiusz and Suhail, Yusra
+               and Salaun, Emory and Ogden, Brandt and Bernardo Jr., Nicholas D.
+               and Macht, Gretchen A. and Wallace, Shaun},
+  title     = {VoteLayout: An Interactive Web Designer for 2D Physical Polling
+               Place Layouts and Accessible Walking Paths},
+  year      = {2026},
+  publisher = {Zenodo},
+  version   = {v1.0},
+  doi       = {10.5281/zenodo.25364253},
+  url       = {https://doi.org/10.5281/zenodo.25364253}
+}
+```
+
+The software is archived on Zenodo: [https://doi.org/10.5281/zenodo.25364253](https://doi.org/10.5281/zenodo.25364253).
 
 ## License
 
